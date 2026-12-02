@@ -11,6 +11,7 @@ Prepared 2026-12-03. Nothing here is submitted yet: the hosted discovery fix and
 | GitHub `techreone/cleanfetch-mcp` | `gh repo create --private`? | this directory | public repo is required by the Official Registry for `io.github.techreone/cleanfetch`; publish public |
 | Official MCP Registry | `mcp-publisher validate` then `publish` via GitHub OIDC | `server.json` | tag `v0.1.0` and public repo first |
 | Glama | connector exists; re-crawl after deploy | `https://glama.ai/mcp/connectors/dev.cleanfetch.api/clean-fetch` | needs the deployed `tools/list` |
+| LobeHub MCP | **published** | https://lobehub.com/mcp/techreone-cleanfetch-mcp | `lhm plugin publish` after `lhm login` + `lhm github connect` |
 | awesome-mcp-servers PR | `gh` fork + PR | one JSON/YAML row | upstream review, no login extra |
 
 ## Needs a human sign-in or captcha
@@ -20,7 +21,6 @@ Prepared 2026-12-03. Nothing here is submitted yet: the hosted discovery fix and
 | Smithery | https://smithery.ai (GitHub login) | repo URL `https://github.com/techreone/cleanfetch-mcp`; it reads `server.json` |
 | PulseMCP | https://www.pulsemcp.com/submit | name CleanFetch, URL https://api.cleanfetch.dev/mcp, repo, docs https://cleanfetch.dev/docs/mcp |
 | mcp.so | https://mcp.so/submit | same fields; GitHub login |
-| LobeHub MCP | https://lobehub.com/mcp | submit form / GitHub PR; requires account |
 | Official Registry fallback | https://registry.modelcontextprotocol.io | use `mcp-publisher login github` if OIDC cannot run |
 
 ## Listing copy
