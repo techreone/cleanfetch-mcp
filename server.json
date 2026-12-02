@@ -8,7 +8,7 @@
     "url": "https://github.com/techreone/cleanfetch-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icons": [
     {
       "src": "https://cleanfetch.dev/logo.svg",
@@ -28,7 +28,7 @@
     {
       "registryType": "npm",
       "identifier": "cleanfetch-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
