@@ -2,7 +2,7 @@
   "mcpServers": {
     "cleanfetch": {
       "command": "npx",
-      "args": ["-y", "@cleanfetch/mcp"],
+      "args": ["-y", "cleanfetch-mcp"],
       "env": {
         "CLEANFETCH_API_KEY": "cf_live_your_key"
       }

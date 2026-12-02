@@ -15,13 +15,13 @@ Local **stdio** MCP server for [CleanFetch](https://cleanfetch.dev). It connects
 
 ### One-click install
 
-- Cursor: [Install in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=cleanfetch&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBjbGVhbmZldGNoL21jcCJdLCJlbnYiOnsiQ0xFQU5GRVRDSF9BUElfS0VZIjoiWU9VUl9LRVkifX0=) — replace `YOUR_KEY` after install.
-- VS Code: [Install in VS Code](vscode:mcp/install?%7B%22name%22%3A%22cleanfetch%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40cleanfetch%2Fmcp%22%5D%2C%22env%22%3A%7B%22CLEANFETCH_API_KEY%22%3A%22%24%7Binput%3Acleanfetch-key%7D%22%7D%7D) — VS Code asks for the key once.
+- Cursor: [Install in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=cleanfetch&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImNsZWFuZmV0Y2gtbWNwIl0sImVudiI6eyJDTEVBTkZFVENIX0FQSV9LRVkiOiJZT1VSX0tFWSJ9fQ==) — replace `YOUR_KEY` after install.
+- VS Code: [Install in VS Code](vscode:mcp/install?%7B%22name%22%3A%22cleanfetch%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22cleanfetch-mcp%22%5D%2C%22env%22%3A%7B%22CLEANFETCH_API_KEY%22%3A%22%24%7Binput%3Acleanfetch-key%7D%22%7D%7D) — VS Code asks for the key once.
 
 ### Claude Code
 
 ```bash
-claude mcp add cleanfetch --env CLEANFETCH_API_KEY=cf_live_your_key -- npx -y @cleanfetch/mcp
+claude mcp add cleanfetch --env CLEANFETCH_API_KEY=cf_live_your_key -- npx -y cleanfetch-mcp
 ```
 
 ### Cursor, Windsurf, Claude Desktop
@@ -31,7 +31,7 @@ claude mcp add cleanfetch --env CLEANFETCH_API_KEY=cf_live_your_key -- npx -y @c
   "mcpServers": {
     "cleanfetch": {
       "command": "npx",
-      "args": ["-y", "@cleanfetch/mcp"],
+      "args": ["-y", "cleanfetch-mcp"],
       "env": {
         "CLEANFETCH_API_KEY": "cf_live_your_key"
       }
@@ -45,7 +45,7 @@ claude mcp add cleanfetch --env CLEANFETCH_API_KEY=cf_live_your_key -- npx -y @c
 ```toml
 [mcp_servers.cleanfetch]
 command = "npx"
-args = ["-y", "@cleanfetch/mcp"]
+args = ["-y", "cleanfetch-mcp"]
 env = { CLEANFETCH_API_KEY = "cf_live_your_key" }
 ```
 

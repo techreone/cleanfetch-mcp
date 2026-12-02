@@ -6,7 +6,7 @@ Prepared 2026-12-03. Nothing here is submitted yet: the hosted discovery fix and
 
 | Target | Method | Input | Blocker |
 | --- | --- | --- | --- |
-| npm `@cleanfetch/mcp` | `npm publish --access public` | `cleanfetch-mcp` tarball | npm login is `techreone`; 2FA or token needed if the CLI asks |
+| npm `cleanfetch-mcp` | `npm publish --access public` | `cleanfetch-mcp` tarball | npm login is `techreone`; 2FA or token needed if the CLI asks |
 | npm `@cleanfetch/cli` / `cleanfetch` | `npm publish --access public` | both tarballs | same account |
 | GitHub `techreone/cleanfetch-mcp` | `gh repo create --private`? | this directory | public repo is required by the Official Registry for `io.github.techreone/cleanfetch`; publish public |
 | Official MCP Registry | `mcp-publisher validate` then `publish` via GitHub OIDC | `server.json` | tag `v0.1.0` and public repo first |
@@ -30,7 +30,7 @@ Tagline: Public web data for AI agents: one JSON envelope, 1,100+ mapped operati
 Remote URL: https://api.cleanfetch.dev/mcp
 Repository: https://github.com/techreone/cleanfetch-mcp
 Docs: https://cleanfetch.dev/docs/mcp
-Install: npx -y @cleanfetch/mcp
+Install: npx -y cleanfetch-mcp
 Auth: x-api-key or Authorization: Bearer (CLEANFETCH_API_KEY for stdio)
 Tags: public-data, web-scraping, trends, hackernews, github, youtube, mcp
 

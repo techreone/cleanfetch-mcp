@@ -1,5 +1,5 @@
 {
-  "name": "@cleanfetch/mcp",
+  "name": "cleanfetch-mcp",
   "version": "0.1.0",
   "description": "CleanFetch MCP server over stdio. Uses your CLEANFETCH_API_KEY to call the hosted CleanFetch tools.",
   "license": "MIT",
@@ -8,7 +8,11 @@
     "cleanfetch-mcp": "dist/index.js"
   },
   "main": "dist/index.js",
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
