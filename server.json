@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.techreone/cleanfetch",
   "title": "CleanFetch",
-  "description": "Public web data for AI agents: search the catalog, call any of 1,100+ mapped endpoints, and read trends, pages, media and repositories as one JSON envelope.",
+  "description": "Public web data for AI agents: 1,100+ mapped endpoints, one JSON envelope, four tools.",
   "websiteUrl": "https://cleanfetch.dev/docs/mcp",
   "repository": {
     "url": "https://github.com/techreone/cleanfetch-mcp",
@@ -13,7 +13,9 @@
     {
       "src": "https://cleanfetch.dev/logo.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "remotes": [
