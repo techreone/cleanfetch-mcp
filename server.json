@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.techreone/cleanfetch",
+  "title": "CleanFetch",
+  "description": "Public web data for AI agents: search the catalog, call any of 1,100+ mapped endpoints, and read trends, pages, media and repositories as one JSON envelope.",
+  "websiteUrl": "https://cleanfetch.dev/docs/mcp",
+  "repository": {
+    "url": "https://github.com/techreone/cleanfetch-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "icons": [
+    {
+      "src": "https://cleanfetch.dev/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cleanfetch.dev/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@cleanfetch/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CLEANFETCH_API_KEY",
+          "description": "CleanFetch API key (cf_live_...). Create one free at https://cleanfetch.dev/settings/apikeys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

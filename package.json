@@ -1,0 +1,45 @@
+{
+  "name": "@cleanfetch/mcp",
+  "version": "0.1.0",
+  "description": "CleanFetch MCP server over stdio. Uses your CLEANFETCH_API_KEY to call the hosted CleanFetch tools.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cleanfetch-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techreone/cleanfetch-mcp.git"
+  },
+  "homepage": "https://cleanfetch.dev/docs/mcp",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cleanfetch",
+    "public-data",
+    "api",
+    "web-scraping",
+    "trends",
+    "hackernews",
+    "github"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0"
+  }
+}
